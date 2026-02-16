@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Heart, Lock, Sparkles, ArrowDown, Camera, Music2 } from "lucide-react";
-
+import { Analytics } from "@vercel/analytics/react";
 
 import PasswordGate from "./components/PasswordGate";
 import FloatingHearts from "./components/FloatingHearts";
@@ -346,6 +346,7 @@ useEffect(() => {
           © {new Date().getFullYear()} — Abd’samad × Jumoke
         </p>
       </footer>
+      <Analytics />
     </div>
   );
 }
